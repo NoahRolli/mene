@@ -1,0 +1,50 @@
+# ============================================================
+# Mene — Python Dependencies
+# Python 3.11+ erforderlich (fuer tomllib, besseres Typing)
+# ============================================================
+
+# --- Web-Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# --- Database / ORM ---
+sqlalchemy==2.0.36
+
+# --- SQLite mit Encryption (SQLCipher) ---
+# sqlcipher3-binary liefert vorkompilierte Wheels -> kein C-Build noetig
+sqlcipher3-binary==0.5.4
+
+# --- Auth & Password-Hashing ---
+# argon2-cffi: OWASP-empfohlenes Password-Hashing (besser als bcrypt fuer neue Projekte)
+argon2-cffi==23.1.0
+
+# --- JWT / Session-Tokens ---
+# python-jose mit cryptography-Backend (nicht pycryptodome, weniger CVEs)
+python-jose[cryptography]==3.3.0
+
+# --- Symmetric Encryption (fuer Key-Derivation, Backup-Encryption, etc.) ---
+cryptography==43.0.3
+
+# --- Request-Validation ---
+pydantic==2.9.2
+pydantic-settings==2.6.1
+email-validator==2.2.0
+
+# --- Environment-Variablen ---
+python-dotenv==1.0.1
+
+# --- Rate-Limiting (Brute-Force-Schutz bei Login) ---
+slowapi==0.1.9
+
+# --- HTTP-Client (fuer spaetere Garmin-Integration, Ollama-Calls) ---
+httpx==0.27.2
+
+# --- Logging (strukturiert, ohne PII) ---
+structlog==24.4.0
+
+# --- Testing (Dev-only, aber im Container auch drin fuer CI) ---
+pytest==8.3.3
+pytest-asyncio==0.24.0
+
+# --- Multipart (fuer Form-Data, File-Uploads spaeter) ---
+python-multipart==0.0.17

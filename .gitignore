@@ -1,0 +1,91 @@
+# ============================================================
+# Mene .gitignore
+# Security-first: lieber zu viel ignorieren als zu wenig.
+# ============================================================
+
+# --- Secrets & Keys (NIEMALS committen) ---
+.env
+.env.*
+!.env.example
+.keys/
+*.key
+*.pem
+*.crt
+*.p12
+secrets/
+
+# --- Datenbanken (enthalten User-Daten) ---
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+local_storage/
+data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- IDE ---
+.vscode/
+!.vscode/settings.json.example
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Backups (koennten Daten enthalten) ---
+backups/
+*.bak
+*.backup
+*.dump
+
+# --- Session-Files / Caches ---
+sessions/
+cache/
+.cache/
+
+# --- Docker ---
+docker-compose.override.yml
+
+# --- Tests mit evtl. echten Daten ---
+test_data/
+*_test.db
